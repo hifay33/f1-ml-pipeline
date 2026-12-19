@@ -1,0 +1,15 @@
+{
+  "status": "SUCCESS",
+  "duration_sec": 0.0079,
+  "config": {
+    "dataset_name": "f1_race_win_synthetic",
+    "n_samples": 300,
+    "test_size": 0.2,
+    "random_state": 42,
+    "model_name": "logreg",
+    "output_path": "artifacts/logreg_report.json"
+  },
+  "model": "LogisticRegression",
+  "metric": "accuracy",
+  "value": 0.9667
+}
